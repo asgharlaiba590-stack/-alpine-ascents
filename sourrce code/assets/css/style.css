@@ -1,0 +1,1576 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+/* Logo */
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.mountain-icon {
+    font-size: 35px;
+    color: #5b6b8c;
+}
+
+.logo-text h2 {
+    font-size: 17px;
+    color: #5b6b8c;
+}
+
+.logo-text p {
+    font-size: 9px;
+    letter-spacing: 3px;
+    background: #5b6b8c;
+    color: white;
+    text-align: center;
+    padding: 2px;
+}
+
+.line {
+    width: 1px;
+    height: 40px;
+    background: #ddd;
+    margin-left: 10px;
+}
+
+.side-text {
+    font-size: 11px;
+    color: #888;
+    line-height: 1.5;
+}
+
+/* Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+}
+
+.nav-links li a:hover {
+    color: #e11d2e;
+}
+
+/* Right Button */
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.book-btn {
+    background: #e11d2e;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.cart {
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* Hero - آپ والی تصویر */
+.hero {
+    background-image: url('mountain.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 550px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    text-shadow: 2px 2px 10px black;
+}
+
+.hero h3 {
+    font-size: 24px;
+    margin-top: 10px;
+    font-style: italic;
+    text-shadow: 2px 2px 10px black;
+}
+
+.explore-btn {
+    background: #e11d2e;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    margin-top: 25px;
+    font-weight: bold;
+    border-radius: 25px;
+}
+
+/* About */
+.about {
+    text-align: center;
+    padding: 50px 100px;
+}
+
+.about h2 {
+    font-size: 30px;
+    color: #1e3a6e;
+    margin-bottom: 15px;
+}
+
+.about p {
+    color: #555;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px 40px 60px 40px;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+}
+
+.card h3 {
+    margin: 15px 0 8px 0;
+    color: #1e3a6e;
+}
+
+.card p {
+    color: #777;
+    font-size: 14px;
+    padding: 0 15px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #e11d2e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="Description" content="Alpine Ascents - Guided mountain expeditions, snowy peaks, and unforgettable outdoor adventures."/>
+  <title>Alpine Ascents | Mountain Expeditions & Tours</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://jsdelivr.net">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  
+  <!-- Your Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Enhanced Visual Styling -->
+  <style>
+    :root {
+      --alpine-dark: #0f172a;
+      --alpine-slate: #1e293b;
+      --alpine-gold: #f59e0b;
+      --alpine-gold-hover: #d97706;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      color: #334155;
+      background-color: #f8fafc;
+    }
+
+    h1, h2, h3, h4, h5, h6, .navbar-brand {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Navbar Styling */
+    .navbar-alpine {
+      background-color: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 1rem 0;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .navbar-alpine .nav-link {
+      color: rgba(255, 255, 255, 0.85) !important;
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      margin: 0 0.5rem;
+      transition: color 0.3s ease;
+    }
+
+    .navbar-alpine .nav-link:hover,
+    .navbar-alpine .nav-link.active {
+      color: var(--alpine-gold) !important;
+    }
+
+    /* Hero Carousel */
+    .carousel-item {
+      height: 82vh;
+      min-height: 500px;
+      background-color: var(--alpine-dark);
+    }
+
+    .carousel-item img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      filter: brightness(0.65);
+    }
+
+    .carousel-caption {
+      bottom: 22%;
+      text-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+    }
+
+    /* Section Heading */
+    .section-divider {
+      width: 60px;
+      height: 4px;
+      background-color: var(--alpine-gold);
+      margin: 0.75rem auto 1.25rem;
+      border-radius: 2px;
+    }
+
+    /* Tour Cards */
+    .tour-card {
+      border-radius: 16px !important;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+      background: #ffffff;
+    }
+
+    .tour-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 18px 35px rgba(15, 23, 42, 0.12) !important;
+    }
+
+    .card-img-wrapper {
+      position: relative;
+      height: 220px;
+      overflow: hidden;
+    }
+
+    .card-img-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .tour-card:hover .card-img-wrapper img {
+      transform: scale(1.08);
+    }
+
+    .card-badge {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: rgba(15, 23, 42, 0.85);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.35rem 0.75rem;
+      border-radius: 50px;
+      backdrop-filter: blur(4px);
+    }
+
+    .tour-btn {
+      background-color: var(--alpine-gold);
+      border: none;
+      color: #0f172a;
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+    }
+
+    .tour-btn:hover {
+      background-color: var(--alpine-gold-hover);
+      color: #ffffff;
+      transform: translateX(3px);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    }
+
+    .footer-heading {
+      color: #ffffff;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 0.9rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.6rem;
+    }
+
+    .footer-links a, .contact-item {
+      color: rgba(255, 255, 255, 0.65);
+      text-decoration: none;
+      transition: color 0.25s ease, padding-left 0.25s ease;
+      display: inline-block;
+    }
+
+    .footer-links a:hover, .contact-item:hover {
+      color: var(--alpine-gold);
+      padding-left: 4px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-alpine sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold fs-4 d-flex align-items-center" href="index.html">
+        <i class="fas fa-mountain text-warning me-2"></i>
+        ALPINE <span class="text-warning ms-1">ASCENTS</span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#alpineNavbar" aria-controls="alpineNavbar" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="alpineNavbar">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="galley.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="tours.html">Tours</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Navbar End -->
+
+  <!-- Hero Carousel -->
+  <div id="carouselExampleIndicators" class="carousel slide carousel-fade" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="assets/image/pic 1.jpg" class="d-block w-100" alt="Majestic Mountain Peaks">
+        <div class="carousel-caption d-none d-md-block">
+          <span class="badge bg-warning text-dark text-uppercase px-3 py-2 mb-3 fw-bold">2026 Expeditions Open</span>
+          <h1 class="display-4 fw-bold">Conquer the Highest Peaks</h1>
+          <p class="lead mb-4">Experience guided alpine treks across breathtaking ridges and pristine glaciers.</p>
+          <a href="tours.html" class="btn btn-warning btn-lg rounded-pill px-4 fw-bold shadow">Explore Tours</a>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="assets/image/pic 11.jpg" class="d-block w-100" alt="Snowy Ridge Trail">
+        <div class="carousel-caption d-none d-md-block">
+          <span class="badge bg-warning text-dark text-uppercase px-3 py-2 mb-3 fw-bold">Winter Adventures</span>
+          <h1 class="display-4 fw-bold">Into the Snowy Wilderness</h1>
+          <p class="lead mb-4">Discover untouched winter trails led by certified mountain guides.</p>
+          <a href="galley.html" class="btn btn-outline-light btn-lg rounded-pill px-4 fw-bold">View Gallery</a>
+        </div>
+      </div>
+
+      <div class="carousel-item">
+        <img src="assets/image/pic 12.jpg" class="d-block w-100" alt="Alpine Sunrise">
+        <div class="carousel-caption d-none d-md-block">
+          <span class="badge bg-warning text-dark text-uppercase px-3 py-2 mb-3 fw-bold">All Skill Levels</span>
+          <h1 class="display-4 fw-bold">Unforgettable Mountain Memories</h1>
+          <p class="lead mb-4">From scenic valley hikes to high-altitude basecamp climbs.</p>
+          <a href="contact.html" class="btn btn-warning btn-lg rounded-pill px-4 fw-bold shadow">Plan Your Trip</a>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <!-- Hero Carousel End -->
+
+  <!-- Featured Destinations Section -->
+  <section class="py-5 bg-light">
+    <div class="container py-3">
+      <div class="text-center mb-5">
+        <span class="text-warning fw-bold text-uppercase small letter-spacing-1">Where Will You Go Next?</span>
+        <h2 class="fw-bold display-6 mt-1 text-dark">Featured Expeditions</h2>
+        <div class="section-divider"></div>
+        <p class="text-muted mx-auto" style="max-width: 600px;">
+          Handpicked mountain trails, glacial valleys, and summit routes designed for thrill-seekers and nature lovers.
+        </p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-3">
+          <div class="card tour-card h-100 overflow-hidden shadow-sm border-0">
+            <div class="card-img-wrapper">
+              <img src="assets/image/pic 1.jpg" alt="Summit Ridge">
+
+              <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="Description" content="Discover the story behind Alpine Ascents. Explore breathtaking mountains, hidden trails, and guided trekking adventures."/>
+  <title>About Us | Alpine Ascents</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  
+  <!-- Bootstrap Icons (Fixed missing link from original code) -->
+  <link rel="stylesheet" href="https://jsdelivr.net">
+
+  <style>
+    :root {
+      --primary-dark: #0b192c;
+      --secondary-dark: #132743;
+      --accent-gold: #f59e0b;
+      --accent-gold-hover: #d97706;
+      --light-bg: #f8fafc;
+      --text-muted: #64748b;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #1e293b;
+      background-color: #ffffff;
+      overflow-x: hidden;
+    }
+
+    h1, h2, .brand-font {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* Navbar Styling */
+    .navbar {
+      background: rgba(11, 25, 44, 0.92);
+      backdrop-filter: blur(10px);
+      padding: 1rem 0;
+      transition: all 0.3s ease;
+    }
+
+    .navbar-brand {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      letter-spacing: 1px;
+      font-size: 1.4rem;
+    }
+
+    .nav-link {
+      color: rgba(255, 255, 255, 0.85) !important;
+      font-weight: 500;
+      text-transform: capitalize;
+      margin: 0 0.5rem;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: var(--accent-gold) !important;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: 0;
+      left: 50%;
+      background-color: var(--accent-gold);
+      transition: all 0.3s ease;
+      transform: translateX(-50%);
+    }
+
+    .nav-link:hover::after, .nav-link.active::after {
+      width: 80%;
+    }
+
+    /* Hero Section */
+    .about-hero {
+      position: relative;
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: url('https://unsplash.com') center/cover no-repeat fixed;
+      color: #ffffff;
+      padding-top: 80px;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(11, 25, 44, 0.75) 0%, rgba(11, 25, 44, 0.55) 50%, rgba(11, 25, 44, 0.9) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+      background: rgba(245, 158, 11, 0.12);
+      padding: 6px 16px;
+      border-radius: 50px;
+      margin-bottom: 1rem;
+      border: 1px solid rgba(245, 158, 11, 0.3);
+    }
+
+    .about-hero h1 {
+      font-size: clamp(2.8rem, 5vw, 4.5rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 1.5rem;
+    }
+
+    .about-hero h1 span {
+      color: var(--accent-gold);
+      font-style: italic;
+    }
+
+    .about-hero p {
+      font-size: 1.15rem;
+      color: rgba(255, 255, 255, 0.88);
+      line-height: 1.8;
+      margin-bottom: 2.2rem;
+    }
+
+    .explore-btn {
+      background-color: var(--accent-gold);
+      color: var(--primary-dark);
+      font-weight: 700;
+      padding: 14px 32px;
+      border-radius: 50px;
+      border: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 10px 25px rgba(245, 158, 11, 0.35);
+    }
+
+    .explore-btn:hover {
+      background-color: var(--accent-gold-hover);
+      color: #ffffff;
+      transform: translateY(-3px);
+      box-shadow: 0 15px 30px rgba(245, 158, 11, 0.45);
+    }
+
+    /* Story Section */
+    .story-section {
+      padding: 6rem 0;
+    }
+
+    .story-img-wrapper {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.18);
+    }
+
+    .story-img-wrapper img {
+      transition: transform 0.6s ease;
+    }
+
+    .story-img-wrapper:hover img {
+      transform: scale(1.04);
+    }
+
+    /* Why Choose Us Section */
+    .why-section {
+      padding: 6rem 0;
+      background-color: var(--light-bg);
+    }
+
+    .section-title {
+      font-size: 2.6rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-bottom: 1rem;
+    }
+
+    .section-title span {
+      color: var(--accent-gold);
+    }
+
+    .feature-card {
+      background: #ffffff;
+      padding: 2.5rem 2rem;
+      border-radius: 20px;
+      border: 1px solid rgba(226, 232, 240, 0.8);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+      transition: all 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+      text-align: center;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(11, 25, 44, 0.09);
+      border-color: rgba(245, 158, 11, 0.4);
+    }
+
+    .icon-circle {
+      width: 70px;
+      height: 70px;
+      background: rgba(245, 158, 11, 0.12);
+      color: var(--accent-gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      margin: 0 auto 1.5rem;
+      transition: all 0.3s ease;
+    }
+
+    .feature-card:hover .icon-circle {
+      background: var(--accent-gold);
+      color: #ffffff;
+      transform: rotateY(180deg);
+    }
+
+    .feature-card h4 {
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.8rem;
+    }
+
+    .feature-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+
+    /* Stats Section */
+    .stats-section {
+      padding: 5rem 0;
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--secondary-dark) 100%);
+      color: #ffffff;
+      position: relative;
+    }
+
+    .stats-box {
+      padding: 2rem 1.5rem;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(6px);
+      transition: transform 0.3s ease;
+    }
+
+    .stats-box:hover {
+      transform: translateY(-5px);
+      background: rgba(255, 255, 255, 0.07);
+    }
+
+    .stats-box i {
+      font-size: 2.2rem;
+      color: var(--accent-gold);
+      margin-bottom: 0.8rem;
+      display: inline-block;
+    }
+
+    .stats-box h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 2.6rem;
+      font-weight: 800;
+      margin-bottom: 0.25rem;
+    }
+
+    .stats-box p {
+      color: rgba(255, 255, 255, 0.75);
+      font-weight: 500;
+      margin-bottom: 0;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 0.85rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: #07101d;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-heading {
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-size: 0.85rem;
+      color: #ffffff;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.65rem;
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.65);
+      text-decoration: none;
+      text-transform: capitalize;
+      transition: all 0.25s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-gold);
+      padding-left: 5px;
+    }
+
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      color: rgba(255, 255, 255, 0.75);
+      text-decoration: none;
+      margin-bottom: 0.75rem;
+      transition: color 0.25s ease;
+    }
+
+    .contact-item:hover {
+      color: var(--accent-gold);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <i class="bi bi-triangle-fill text-warning me-2"></i>
+        ALPINE <span class="text-warning ms-1">ASCENTS</span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="tours.html">Tours</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="about-hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content text-center">
+      <span class="section-tag">Discover Our Story</span>
+      <h1>About <span>Alpine Ascents</span></h1>
+      <p class="mx-auto">
+        Adventure begins where the road ends. Explore breathtaking mountains, discover hidden trails, and create unforgettable memories with expert local guides.
+
+
+
+        <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="Description" content="Explore breathtaking mountain landscapes, alpine lakes, and scenic peaks with Alpine Ascents."/>
+  
+  <!-- Bootstrap 5 & Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  
+  <!-- Google Fonts -->
+  <link href="https://googleapis.com" rel="stylesheet">
+  
+  <!-- Your Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  
+  <title>Gallery | Alpine Ascents</title>
+
+  <style>
+    :root {
+      --primary-dark: #0f172a;
+      --secondary-dark: #1e293b;
+      --accent-blue: #38bdf8;
+      --text-light: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+
+    body {
+      background-color: var(--primary-dark);
+      color: var(--text-light);
+      font-family: 'Open Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .navbar-brand {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Navbar Styling */
+    .navbar {
+      background: rgba(15, 23, 42, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 1rem 5%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-light);
+    }
+
+    .logo-area i {
+      color: var(--accent-blue);
+      font-size: 1.8rem;
+    }
+
+    .logo-text h2 {
+      margin: 0;
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      color: var(--text-light);
+      text-decoration: none;
+      text-transform: capitalize;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.3s ease;
+      position: relative;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent-blue);
+    }
+
+    /* Hero Header */
+    .gallery-header {
+      text-align: center;
+      padding: 4rem 1rem 2rem;
+      background: radial-gradient(circle at top, #1e293b 0%, #0f172a 70%);
+    }
+
+    .gallery-header h1 {
+      font-weight: 800;
+      font-size: 2.8rem;
+      margin-bottom: 0.75rem;
+      letter-spacing: 1px;
+    }
+
+    .gallery-header p {
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto 2rem;
+      font-size: 1.05rem;
+    }
+
+    /* Filter Buttons */
+    .filter-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .filter-btn {
+      background: var(--secondary-dark);
+      color: var(--text-light);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 0.5rem 1.25rem;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--accent-blue);
+      color: var(--primary-dark);
+      border-color: var(--accent-blue);
+    }
+
+    /* Gallery Cards */
+    .gallery-card {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      height: 360px;
+      background: var(--secondary-dark);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      cursor: pointer;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+    }
+
+    .gallery-card:hover img {
+      transform: scale(1.08);
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(15, 23, 42, 0.95) 0%,
+        rgba(15, 23, 42, 0.4) 50%,
+        rgba(15, 23, 42, 0.1) 100%
+      );
+      transition: opacity 0.3s ease;
+    }
+
+    .gallery-info {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 1.5rem;
+      transform: translateY(15px);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-card:hover .gallery-info {
+      transform: translateY(0);
+    }
+
+    .gallery-badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.2);
+      color: var(--accent-blue);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      padding: 0.25rem 0.75rem;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 0.6rem;
+    }
+
+    .gallery-info h4 {
+      font-size: 1rem;
+      font-weight: 600;
+      line-height: 1.5;
+      color: #e2e8f0;
+      margin-bottom: 1rem;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .view-btn {
+      background: var(--accent-blue);
+      color: var(--primary-dark);
+      border: none;
+      padding: 0.45rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      opacity: 0.9;
+      transition: all 0.25s ease;
+    }
+
+    .view-btn:hover {
+      opacity: 1;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(56, 189, 248, 0.4);
+    }
+
+    /* Modal Styling */
+    .modal-content {
+      background-color: var(--secondary-dark);
+      color: var(--text-light);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 16px;
+    }
+
+    .modal-header {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .btn-close {
+      filter: invert(1);
+    }
+
+    /* Responsive Navbar */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 1rem;
+      }
+      .nav-links {
+        gap: 1.2rem;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .gallery-header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="logo-area">
+      <i class="fas fa-mountain"></i>
+      <div class="logo-text">
+        <h2>ALPINE ASCENTS</h2>
+      </div>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="galley.html" class="active">Gallery</a></li>
+      <li><a href="tours.html">Tours</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header & Filter Section -->
+  <header class="gallery-header">
+    <div class="container">
+      <h1>Expedition Gallery</h1>
+      <p>Discover towering snow-capped peaks, serene alpine lakes, and unforgettable sunsets captured during our journeys.</p>
+      
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Views</button>
+        <button class="filter-btn" data-filter="peaks">High Peaks</button>
+        <button class="filter-btn" data-filter="lakes">Lakes & Reflections</button>
+        <button class="filter-btn" data-filter="sunset">Sunset</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Gallery Grid -->
+  <main class="container pb-5">
+    <div class="row g-4 gallery-grid">
+
+      <!-- IMAGE 1 -->
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="peaks">
+        <div class="gallery-card" onclick="openLightbox(this)">
+          <img src="assets/image/pic 13.jpg" alt="Snowy mountain peaks">
+          <div class="gallery-overlay"></div>
+          <div class="gallery-info">
+            <span class="gallery-badge">Mountains</span>
+            <h4>Towering and majestic mountain peaks blanketed in fresh snow.</h4>
+            <button class="view-btn"><i class="fas fa-expand-alt"></i> View</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- IMAGE 2 -->
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="peaks">
+        <div class="gallery-card" onclick="openLightbox(this)">
+          <img src="assets/image/pic 3.jpg" alt="Mount Everest valley view">
+          <div class="gallery-overlay"></div>
+          <div class="gallery-info">
+            <span class="gallery-badge">Mount Everest</span>
+            <h4>Below the mountain lies a lush green meadow with a peaceful wooden cabin.</h4>
+            <button class="view-btn"><i class="fas fa-expand-alt"></i> View</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- IMAGE 3 -->
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="lakes">
+        <div class="gallery-card" onclick="openLightbox(this)">
+          <img src="assets/image/pic 4.jpg" alt="Mountain reflection in water">
+          <div class="gallery-overlay"></div>
+          <div class="gallery-info">
+            <span class="gallery-badge">Snowy Reflection</span>
+            <h4>Crystal-clear waters mirror the snowy peaks and pastel pink-and-blue sky.</h4>
+            <button class="view-btn"><i class="fas fa-expand-alt"></i> View</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- IMAGE 4 -->
+      <div class="col-md-6 col-lg-4 gallery-item" data-category="sunset">
+        <div class="gallery-card" onclick="openLightbox(this)">
+          <img src="assets/image/pic 15.jpg" alt="Mont Blanc at sunset">
+          <div class="gallery-overlay"></div>
+          <div class="gallery-info">
+            <span class="gallery-badge">Mont Blanc</span>
+            <h4>Vibrant red, pink, and golden sunset hues illuminate the rugged alpine summit.</h4>
+            <button class="view-btn"><i class="fas fa-expand-alt"></i> View</button>
+
+
+            <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="Description" content="Explore breathtaking mountain tours across Northern Pakistan with Alpine Ascents."/>
+  <title>Tours | Alpine Ascents</title>
+
+  <!-- Google Fonts -->
+  <link href="https://googleapis.com" rel="stylesheet">
+  <!-- Bootstrap 5 CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+  <!-- Bootstrap Icons (Fixes missing bi-* icons) -->
+  <link rel="stylesheet" href="https://jsdelivr.net">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <!-- Your Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    :root {
+      --primary-color: #0f4c5c;
+      --accent-color: #e36414;
+      --accent-hover: #c8520b;
+      --bg-light: #f4f7f9;
+      --text-dark: #1e293b;
+      --text-muted: #64748b;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      margin: 0;
+    }
+
+    h1, h2, h3, .navbar-brand {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* Navbar Styling */
+    .custom-navbar {
+      background: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(10px);
+      padding: 15px 0;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo-text {
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      color: #ffffff;
+      font-size: 1.4rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .logo-text i {
+      color: var(--accent-color);
+      font-size: 1.6rem;
+    }
+
+    .nav-link-custom {
+      color: #e2e8f0 !important;
+      font-weight: 500;
+      text-transform: capitalize;
+      margin: 0 10px;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+
+    .nav-link-custom:hover,
+    .nav-link-custom.active {
+      color: var(--accent-color) !important;
+    }
+
+    /* Hero Section */
+    .tours-hero {
+      background: linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.75)),
+                  url('assets/image/pic 12.jpg') center/cover no-repeat;
+      color: white;
+      padding: 90px 20px 70px;
+      text-align: center;
+    }
+
+    .tours-hero h1 {
+      font-weight: 800;
+      font-size: 2.8rem;
+      margin-bottom: 12px;
+    }
+
+    .tours-hero p {
+      font-size: 1.1rem;
+      color: #cbd5e1;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Filter Buttons */
+    .filter-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 40px 0 30px;
+    }
+
+    .filter-btn {
+      border: 2px solid #cbd5e1;
+      background: white;
+      color: var(--text-dark);
+      padding: 8px 22px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--primary-color);
+      border-color: var(--primary-color);
+      color: white;
+      box-shadow: 0 4px 12px rgba(15, 76, 92, 0.25);
+    }
+
+    /* Tour Card Styling */
+    .tour-card {
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+    }
+
+    .tour-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 18px 35px rgba(15, 23, 42, 0.12);
+    }
+
+    .tour-image {
+      position: relative;
+      height: 230px;
+      overflow: hidden;
+    }
+
+    .tour-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .tour-card:hover .tour-image img {
+      transform: scale(1.08);
+    }
+
+    .tour-badge {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      background: var(--accent-color);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 50px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .tour-badge.adventure {
+      background: #0f4c5c;
+    }
+
+    .tour-badge.featured {
+      background: #16a34a;
+    }
+
+    .tour-content {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .tour-location {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent-color);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tour-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 10px;
+    }
+
+    .tour-content p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      line-height: 1.6;
+      margin-bottom: 18px;
+      flex-grow: 1;
+    }
+
+    .tour-detail {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-top: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+      margin-bottom: 18px;
+      font-size: 0.86rem;
+      color: var(--text-dark);
+      font-weight: 500;
+    }
+
+    .tour-detail span {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tour-detail i {
+      color: var(--primary-color);
+      font-size: 1rem;
+    }
+
+    .tour-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .price-label {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .tour-price {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--primary-color);
+    }
+
+    .tour-btn {
+      background: var(--primary-color);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .tour-btn:hover {
+      background: var(--accent-color);
+      color: #ffffff;
+      transform: translateX(3px);
+    }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #94a3b8;
+      padding: 35px 0;
+      margin-top: 70px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
+    <div class="container">
+      <a class="logo-text" href="index.html">
+        <i class="fas fa-mountain"></i> ALPINE ASCENTS
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="galley.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom active" href="tours.html">Tours</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="tours-hero">
+    <div class="container">
+      <h1>Discover Our Mountain Expeditions</h1>
+      <p>Curated journeys through Pakistan’s highest peaks, turquoise alpine lakes, and historic valleys.</p>
+    </div>
+  </header>
+
+  <!-- Main Tours Section -->
+  <section class="container">
+    <!-- Interactive Filter Buttons -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All Tours</button>
+      <button class="filter-btn" data-filter="sightseeing">Sightseeing</button>
+      <button class="filter-btn" data-filter="adventure">Adventure & Trekking</button>
+      <button class="filter-btn" data-filter="cultural">Cultural</button>
+    </div>
+
+    <!-- Tour Grid -->
+    <div class="row g-4 tour-grid">
+
+      <!-- Tour 1 -->
+      <div class="col-md-6 col-lg-4 tour-item" data-category="sightseeing">
+        <div class="tour-card">
+          <div class="tour-image">
+            <img src="assets/image/pic 12.jpg" alt="Hunza Valley snowy mountain">
+            <span class="tour-badge">Popular</span>
+          </div>
+          <div class="tour-content">
+            <span class="tour-location"><i class="bi bi-geo-alt-fill"></i> Hunza Valley, Pakistan</span>
+            <h3 class="tour-title">Hunza Serenity Escape</h3>
+            <p>Explore ancient forts, terraced apricot orchards, and panoramic views of Rakaposhi and Ultar Sar.</p>
+            <div class="tour-detail">
+              <span><i class="bi bi-clock"></i> 5 Days</span>
+              <span><i class="bi bi-people"></i> Group Tour</span>
+            </div>
+            <div class="tour-bottom">
+              <div>
+                <span class="price-label">Starting from</span>
+                <span class="tour-price">Rs. 25,000</span>
+              </div>
+              <a href="booking.html" class="tour-btn">Book Now <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tour 2 -->
