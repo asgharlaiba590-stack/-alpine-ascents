@@ -1,184 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="X-UA-Compatible" content="ie=edge">
-<meta name="Description" content="Enter your description here"/>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-<link rel="stylesheet" href="assets/css/style.css">
-<title>Tours</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore guided mountain tours with Alpine Ascents.">
+  <title>Tours | Alpine Ascents</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html"><i class="bi bi-triangle-fill text-warning me-2"></i><span class="brand-name">ALPINE <span class="brand-highlight">ASCENTS</span></span></a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link active" href="tours.html" aria-current="page">Tours</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="btn btn-warning rounded-pill px-4 ms-lg-3 book-now" href="contact.html">Book Now</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
- <!--navbar-->
-  <nav class="navbar">
-    <!-- Logo Start -->
-    <div class="logo-area">
-        <span class="mountain"></span>
-        <div class="logo-text">
-            <h2>ALPINE ASCENTS</h2>
-         </div>
-       </div>
-    <!-- Logo End -->
-     <!-- Links Start -->
-    <ul class="nav-links">
-        <li><a href="index.html">index</a></li>
-        <li><a href="about.html">about</a></li>
-        <li><a href="galley.html">galley</a></li>
-        <li><a href="contact.html">contact</a></li>
-        <li><a href="tours.html">tours</a></li>
-    </ul>
-    </nav>
-<!--navbar end-->
-<div class="row g-4 tour-grid">
-            <!-- tour 1 -->
-             <div class="col-md-6 col-lg-4 tour-item" data-category="sightseeing">
-                <div class="tour-card">
-                    <div class="tour-image">
-                        <img src="assets/image/pic 12.jpg" alt="snowy mountain">
-                        <span class="tour-badge">Popular</span>
-                    </div>
-                    <div class="tour-content">
-                        <span class="tour-location"><i class="bi bi-geo-alt-fill"></i>Hunza , Pakistan</span>
-                        <p>
-                            Explore beautiful villages, mountain views and the peaceful landscapes of Hunza Valley.
-                        </p>
-                        <div class="tour-detail">
-                            <span><i class="bi bi-clock"></i>5 Days</span>
-                            <span><i class="bi bi-people"></i>Group Tour</span>
-                        </div>
-                        <div class="tour-bottom">
-                            <span class="tour-price">From 250Rs</span>
-                            <a href="booking.html" class="tour-btn">Book Now <i class="bi bi-arrow-right"></i></a>
+  <header class="tours-hero">
+    <div class="container"><h1>Guided Mountain Tours</h1><p>Choose a carefully planned journey through beautiful valleys, rugged ridges, and unforgettable peaks.</p></div>
+  </header>
 
-                        </div>
-                    </div>
-                </div>
-             </div>
-             <!-- tour 1 -->
-             <div class="col-md-6 col-lg-4 tour-item" data-category="sightseeing">
-                <div class="tour-card">
-                    <div class="tour-image">
-                        <img src="assets/image/pic 13.jpg" alt="snowy mountain">
-                        <span class="tour-badge">Popular</span>
-                    </div>
-                    <div class="tour-content">
-                        <span class="tour-location"><i class="bi bi-geo-alt-fill"></i>Hunza , Pakistan</span>
-                        <p>
-                            Explore beautiful villages, mountain views and the peaceful landscapes of Hunza Valley.
-                        </p>
-                        <div class="tour-detail">
-                            <span><i class="bi bi-clock"></i>5 Days</span>
-                            <span><i class="bi bi-people"></i>Group Tour</span>
-                        </div>
-                        <div class="tour-bottom">
-                            <span class="tour-price">From 260Rs</span>
-                            <a href="booking.html" class="tour-btn">Book Now <i class="bi bi-arrow-right"></i></a>
+  <main class="container">
+    <div class="row g-4 tour-grid">
+      <div class="col-md-6 col-lg-4"><article class="tour-card"><div class="tour-image"><img src="assets/image/pic 12.jpg" alt="Snowy mountain"><span class="tour-badge">Popular</span></div><div class="tour-content"><span class="tour-location"><i class="bi bi-geo-alt-fill"></i>Hunza, Pakistan</span><h2 class="tour-title">Hunza Valley Explorer</h2><p>Explore beautiful villages, mountain views, and the peaceful landscapes of Hunza Valley.</p><div class="tour-detail"><span><i class="bi bi-clock"></i>5 Days</span><span><i class="bi bi-people"></i>Group Tour</span></div><div class="tour-bottom"><span class="tour-price">From PKR 25,000</span><a href="contact.html" class="tour-btn">Book Now <i class="bi bi-arrow-right"></i></a></div></div></article></div>
+      <div class="col-md-6 col-lg-4"><article class="tour-card"><div class="tour-image"><img src="assets/image/pic 13.jpg" alt="Snow-covered summit"><span class="tour-badge">Popular</span></div><div class="tour-content"><span class="tour-location"><i class="bi bi-geo-alt-fill"></i>Skardu, Pakistan</span><h2 class="tour-title">Highland Summit Trek</h2><p>Journey across dramatic highlands with wide views of glacial valleys and distant summits.</p><div class="tour-detail"><span><i class="bi bi-clock"></i>6 Days</span><span><i class="bi bi-people"></i>Group Tour</span></div><div class="tour-bottom"><span class="tour-price">From PKR 26,000</span><a href="contact.html" class="tour-btn">Book Now <i class="bi bi-arrow-right"></i></a></div></div></article></div>
+      <div class="col-md-6 col-lg-4"><article class="tour-card"><div class="tour-image"><img src="assets/image/pic 14.jpg" alt="Mountain lake"><span class="tour-badge">Scenic</span></div><div class="tour-content"><span class="tour-location"><i class="bi bi-geo-alt-fill"></i>Gilgit-Baltistan</span><h2 class="tour-title">Alpine Lake Journey</h2><p>Follow tranquil trails through pine forests to bright lakes beneath towering mountain walls.</p><div class="tour-detail"><span><i class="bi bi-clock"></i>7 Days</span><span><i class="bi bi-people"></i>Group Tour</span></div><div class="tour-bottom"><span class="tour-price">From PKR 45,000</span><a href="contact.html" class="tour-btn">Book Now <i class="bi bi-arrow-right"></i></a></div></div></article></div>
+      <div class="col-md-6 col-lg-4"><article class="tour-card"><div class="tour-image"><img src="assets/image/pic 15.jpg" alt="Mountain sunset"><span class="tour-badge">Sunset</span></div><div class="tour-content"><span class="tour-location"><i class="bi bi-geo-alt-fill"></i>Swat, Pakistan</span><h2 class="tour-title">Golden Ridge Walk</h2><p>Enjoy gentle ridgeline trails and memorable sunset views across green mountain slopes.</p><div class="tour-detail"><span><i class="bi bi-clock"></i>4 Days</span><span><i class="bi bi-people"></i>Group Tour</span></div><div class="tour-bottom"><span class="tour-price">From PKR 30,000</span><a href="contact.html" class="tour-btn">Book Now <i class="bi bi-arrow-right"></i></a></div></div></article></div>
+      <div class="col-md-6 col-lg-4"><article class="tour-card"><div class="tour-image"><img src="assets/image/pic 3.jpg" alt="Green mountain valley"><span class="tour-badge">Nature</span></div><div class="tour-content"><span class="tour-location"><i class="bi bi-geo-alt-fill"></i>Naran, Pakistan</span><h2 class="tour-title">Meadow and Valley Trek</h2><p>Walk through wildflower meadows, quiet villages, and shaded forest trails.</p><div class="tour-detail"><span><i class="bi bi-clock"></i>5 Days</span><span><i class="bi bi-people"></i>Group Tour</span></div><div class="tour-bottom"><span class="tour-price">From PKR 40,000</span><a href="contact.html" class="tour-btn">Book Now <i class="bi bi-arrow-right"></i></a></div></div></article></div>
+      <div class="col-md-6 col-lg-4"><article class="tour-card"><div class="tour-image"><img src="assets/image/pic 4.jpg" alt="Mountain lake at dusk"><span class="tour-badge">Adventure</span></div><div class="tour-content"><span class="tour-location"><i class="bi bi-geo-alt-fill"></i>Khaplu, Pakistan</span><h2 class="tour-title">Summit Challenge</h2><p>Take on a challenging high-altitude route designed for prepared, experienced trekkers.</p><div class="tour-detail"><span><i class="bi bi-clock"></i>9 Days</span><span><i class="bi bi-people"></i>Small Group</span></div><div class="tour-bottom"><span class="tour-price">From PKR 50,000</span><a href="contact.html" class="tour-btn">Book Now <i class="bi bi-arrow-right"></i></a></div></div></article></div>
+    </div>
+  </main>
 
-                        </div>
-                    </div>
-                </div>
-             </div>
-             <!-- tour 1 -->
-             <div class="col-md-6 col-lg-4 tour-item" data-category="sightseeing">
-                <div class="tour-card">
-                    <div class="tour-image">
-                        <img src="assets/image/pic 14.jpg" alt="snowy mountain">
-                        <span class="tour-badge">Popular</span>
-                    </div>
-                    <div class="tour-content">
-                        <span class="tour-location"><i class="bi bi-geo-alt-fill"></i>Hunza , Pakistan</span>
-                        <p>
-                            Explore beautiful villages, mountain views and the peaceful landscapes of Hunza Valley.
-                        </p>
-                        <div class="tour-detail">
-                            <span><i class="bi bi-clock"></i>5 Days</span>
-                            <span><i class="bi bi-people"></i>Group Tour</span>
-                        </div>
-                        <div class="tour-bottom">
-                            <span class="tour-price">From 450Rs</span>
-                            <a href="booking.html" class="tour-btn">Book Now <i class="bi bi-arrow-right"></i></a>
-
-                        </div>
-                    </div>
-                </div>
-             </div>
-             <!-- tour 1 -->
-             <div class="col-md-6 col-lg-4 tour-item" data-category="sightseeing">
-                <div class="tour-card">
-                    <div class="tour-image">
-                        <img src="assets/image/pic 15.jpg" alt="snowy mountain">
-                        <span class="tour-badge">Popular</span>
-                    </div>
-                    <div class="tour-content">
-                        <span class="tour-location"><i class="bi bi-geo-alt-fill"></i>Hunza , Pakistan</span>
-                        <p>
-                            Explore beautiful villages, mountain views and the peaceful landscapes of Hunza Valley.
-                        </p>
-                        <div class="tour-detail">
-                            <span><i class="bi bi-clock"></i>5 Days</span>
-                            <span><i class="bi bi-people"></i>Group Tour</span>
-                        </div>
-                        <div class="tour-bottom">
-                            <span class="tour-price">From 300Rs</span>
-                            <a href="booking.html" class="tour-btn">Book Now <i class="bi bi-arrow-right"></i></a>
-
-                        </div>
-                    </div>
-                </div>
-             </div>
-             <!-- tour 1 -->
-             <div class="col-md-6 col-lg-4 tour-item" data-category="sightseeing">
-                <div class="tour-card">
-                    <div class="tour-image">
-                        <img src="assets/image/pic 3.jpg" alt="snowy mountain">
-                        <span class="tour-badge">Popular</span>
-                    </div>
-                    <div class="tour-content">
-                        <span class="tour-location"><i class="bi bi-geo-alt-fill"></i>Hunza , Pakistan</span>
-                        <p>
-                            Explore beautiful villages, mountain views and the peaceful landscapes of Hunza Valley.
-                        </p>
-                        <div class="tour-detail">
-                            <span><i class="bi bi-clock"></i>5 Days</span>
-                            <span><i class="bi bi-people"></i>Group Tour</span>
-                        </div>
-                        <div class="tour-bottom">
-                            <span class="tour-price">From 400Rs</span>
-                            <a href="booking.html" class="tour-btn">Book Now <i class="bi bi-arrow-right"></i></a>
-
-                        </div>
-                    </div>
-                </div>
-             </div>
-             <!-- tour 1 -->
-             <div class="col-md-6 col-lg-4 tour-item" data-category="sightseeing">
-                <div class="tour-card">
-                    <div class="tour-image">
-                        <img src="assets/image/pic 4.jpg" alt="snowy mountain">
-                        <span class="tour-badge">Popular</span>
-                    </div>
-                    <div class="tour-content">
-                        <span class="tour-location"><i class="bi bi-geo-alt-fill"></i>Hunza , Pakistan</span>
-                        <p>
-                            Explore beautiful villages, mountain views and the peaceful landscapes of Hunza Valley.
-                        </p>
-                        <div class="tour-detail">
-                            <span><i class="bi bi-clock"></i>5 Days</span>
-                            <span><i class="bi bi-people"></i>Group Tour</span>
-                        </div>
-                        <div class="tour-bottom">
-                            <span class="tour-price">From 500Rs</span>
-                            <a href="booking.html" class="tour-btn">Book Now <i class="bi bi-arrow-right"></i></a>
-
-                        </div>
-                    </div>
-                </div>
-             </div>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+  <footer class="custom-footer text-center"><div class="container"><p class="mb-0">&copy; 2026 Alpine Ascents. Student project demo.</p></div></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.1.3/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
